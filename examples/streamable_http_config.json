@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "socialdatax-hongguo": {
+      "type": "streamable_http",
+      "url": "https://mcp.socialdatax.com/hongguo/mcp",
+      "headers": {
+        "Authorization": "Bearer <SOCIALDATAX_API_KEY>"
+      }
+    }
+  }
+}

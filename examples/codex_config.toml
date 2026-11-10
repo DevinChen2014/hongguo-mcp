@@ -1,0 +1,4 @@
+[mcp_servers.socialdatax-hongguo]
+enabled = true
+url = "https://mcp.socialdatax.com/hongguo/mcp"
+bearer_token_env_var = "SOCIALDATAX_API_KEY"
