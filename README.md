@@ -1,5 +1,7 @@
 # 红果短剧 MCP | Hongguo Short Drama MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-devinchen2014-hongguo-mcp-dc978911/badge.svg)](https://www.tensorblock.co/mcp/servers/github-devinchen2014-hongguo-mcp-dc978911)
+
 SocialDataX / 社媒数据助手 provides a hosted, read-only MCP service for Hongguo short drama search, series and episode details, reviews, video comments and episode download links. This repository contains public connection metadata and client examples.
 
 ## 接入 / Connection
